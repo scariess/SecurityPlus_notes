@@ -4,12 +4,11 @@ Might turn it into a webpage soon :3
 
 (NOTE: These notes are somewhat informal, and might be not 100% correct, I just want to share my learning journey :3 )
 
-# Roadmap
-30++ Days
-└── Day 1
-│   ├── 1.1 Control types 
-│   └── 1.2 CIA triad
-└── 
+# <ins> ꪮৎ DAY 1</ins>
+[1.1 Control types](SEC+_1.1.pdf)\
+[1.2 CIA triad](SEC+_1.2.pdf)
+
+
 
 # Learning plan
 - Decided on a 30 day study plan and had each day planned on each topic and areas to study
