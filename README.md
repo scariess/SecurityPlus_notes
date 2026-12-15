@@ -5,7 +5,7 @@ Might turn it into a webpage soon :3
 (NOTE: These notes are somewhat informal, and might be not 100% correct, I just want to share my learning journey :3 )
 
 # <ins> ꪮৎ Domain 1</ins>
-[1.1 Control types](1.1(control_types)pdf)\
+[1.1 Control types](1.1(control_types).pdf)\
 [1.2 CIA triad](1.2(CIA_triad)pdf)\
 [1.2 AAA](1.2(AAA).pdf)
 
