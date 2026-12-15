@@ -4,10 +4,10 @@ Might turn it into a webpage soon :3
 
 (NOTE: These notes are somewhat informal, and might be not 100% correct, I just want to share my learning journey :3 )
 
-# <ins> ꪮৎ DAY 1</ins>
-[1.1 Control types](SEC+_1.1.pdf)\
-[1.2 CIA triad](SEC+_1.2.pdf)
-
+# <ins> ꪮৎ Domain 1</ins>
+[1.1 Control types](1.1(control_types)pdf)\
+[1.2 CIA triad](1.2(CIA_triad)pdf)\
+[1.2 AAA](1.2(AAA).pdf)
 
 
 # Learning plan
