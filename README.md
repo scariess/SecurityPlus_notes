@@ -8,7 +8,7 @@ Might turn it into a webpage soon :3
 [1.1 Control types](1.1(control_types).pdf)\
 [1.2 CIA triad](1.2(CIA_triad)pdf)\
 [1.2 AAA](1.2(AAA).pdf)\
-[1.2 Zero Trust](1.2(zero_trust).pdf)
+[1.2 Zero Trust](1.2(zero_trust).pdf)\
 [Cryptography](Cryptography.pdf)
 
 
