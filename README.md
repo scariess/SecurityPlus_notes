@@ -11,6 +11,12 @@ Might turn it into a webpage soon :3
 [1.2 Zero Trust](1.2(zero_trust).pdf)\
 [Cryptography](Cryptography.pdf)
 
+# <ins> ♡ Domain 2</ins>
+
+# <ins> ꪮৎ Domain 3</ins>
+[Wireless](Wireless.pdf)
+[Networking](Networking.pdf)
+
 
 # Learning plan
 - Decided on a 30 day study plan and had each day planned on each topic and areas to study
