@@ -16,7 +16,9 @@ Might turn it into a webpage soon :3
 
 # <ins> ꪮৎ Domain 3</ins>
 [Wireless](Wireless.pdf)\
-[Networking](Networking.pdf)
+[Networking](Networking.pdf)\
+[Cloud](Cloud.pdf)\
+[Infrastructure](Infrastructure.pdf)
 
 
 # Learning plan
