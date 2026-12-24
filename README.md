@@ -2,7 +2,7 @@
 Archived security+ notes i cooked up while I was studying for the exam, passed on the first try after self studying it for 2-months,
 Might turn it into a webpage soon :3 
 
-(NOTE: These notes are somewhat informal, and might be not 100% correct, I just want to share my learning journey :3 )
+(NOTE: These notes are somewhat informal, and might be not 100% correct, I just want to share my learning journey :3)
 
 # <ins> ꪮৎ Domain 1</ins>
 [1.1 Control types](1.1(control_types).pdf)\
@@ -19,6 +19,9 @@ Might turn it into a webpage soon :3
 [Networking](Networking.pdf)\
 [Cloud](Cloud.pdf)\
 [Infrastructure](Infrastructure.pdf)
+
+# <ins> ♡ Domain 4</ins>
+[Endpoint Security](Endpoint.pdf)
 
 
 # Learning plan
